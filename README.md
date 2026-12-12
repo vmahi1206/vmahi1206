@@ -1,6 +1,6 @@
 # Hi there, I'm V Mahesh 👋
 
-🎯 **Aspiring Data Scientist | Machine Learning Enthusiast** — actively seeking **AI / ML / Data Science** roles
+🎯 **Aspiring Data Scientist | Machine Learning Enthusiast** — actively seeking **AI/ML, Data Science** roles
 
 - 🎓 B.Tech in **CSE (Data Science)** — Sri Venkateswara College of Engineering, Tirupati (2026) · CGPA 8.23/10
 - 💼 Hands-on experience through **Data Analytics & Data Science internships** (Smart Bridge, Rubixe)
@@ -21,7 +21,7 @@
 
 **Machine Learning:** Regression · Classification · Feature Engineering · Model Evaluation · Predictive Modeling
 
-**Deep Learning:** Neural Networks · CNNs · Image Classification
+**Deep Learning:** Neural Networks · Convolutional Neural Networks (CNN) · Image Classification
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -66,6 +66,7 @@ Built 5+ Tableau dashboards for healthcare analytics (+25% reporting efficiency)
 - Machine Learning with Python — NIT Warangal
 - Google Analytics Certification (2026)
 - Deloitte Data Analytics Job Simulation — Forage (2026)
+- **NASSCOM Certified Data Scientist – Gold · 88% · Nasscom Certified Data Scientist**
 - Certified Data Scientist (CDS) – DataMites Advanced Track · Aug–Nov 2026
 - Certificate in Data Science · Aug 2026
 
