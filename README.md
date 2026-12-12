@@ -66,6 +66,8 @@ Built 5+ Tableau dashboards for healthcare analytics (+25% reporting efficiency)
 - Machine Learning with Python — NIT Warangal
 - Google Analytics Certification (2026)
 - Deloitte Data Analytics Job Simulation — Forage (2026)
+- Certified Data Scientist (CDS) – DataMites Advanced Track · Aug–Nov 2026
+- Certificate in Data Science · Aug 2026
 
 ---
 
